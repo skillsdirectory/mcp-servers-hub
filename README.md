@@ -652,7 +652,7 @@ Add any MCP server to your AI tool by editing the config file:
 
 ---
 
-### 📈 Business & Productivity (8 servers)
+### 📈 Business & Productivity (9 servers)
 
 #### 29. Slack MCP — *by Anthropic (Official)*
 > Messages, channels, users & workspace management
@@ -733,6 +733,30 @@ Add any MCP server to your AI tool by editing the config file:
       "env": {
         "GOOGLE_MAPS_API_KEY": "your-google-maps-key"
       }
+    }
+  }
+}
+```
+
+---
+
+#### 32a. Jobs API MCP · *by The Jobs API*
+> Search job postings by title, location and work arrangement.
+>
+> 🔗 [GitHub](https://github.com/thejobsapi/mcp-server) · JavaScript · 🎖️ Official
+
+Use Node.js 20 or later. The default US sample needs no key. Live searches require an account key and consume plan allowance. See the [Jobs API](https://thejobsapi.com/docs/mcp) setup guide.
+
+```json
+{
+  "mcpServers": {
+    "thejobsapi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz",
+        "thejobsapi-mcp"
+      ]
     }
   }
 }
